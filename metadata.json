@@ -1,0 +1,6 @@
+{
+  "name": "Adhul Marketo",
+  "description": "Gas Safety Equipment & Specialty Gases Mumbai",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
